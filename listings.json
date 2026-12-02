@@ -1,18 +1,36 @@
 [
   {
-    "listing": "/projects/index.html",
+    "listing": "/ideas/index.html",
     "items": [
-      "/projects/project-001-phd-nrw-insar/index.html"
+      "/ideas/idea-001-atmospheric-residual-diagnostics/index.html"
     ]
   },
   {
-    "listing": "/experiments/index.html",
+    "listing": "/knowledge/literature.html",
     "items": [
-      "/experiments/exp-001-fusion-loocv/index.html"
+      "/knowledge/vault/02 Literature/Papers/Test Paper.html"
     ]
+  },
+  {
+    "listing": "/knowledge/projects.html",
+    "items": []
   },
   {
     "listing": "/knowledge/publications.html",
+    "items": []
+  },
+  {
+    "listing": "/knowledge/experiments.html",
+    "items": []
+  },
+  {
+    "listing": "/methods/index.html",
+    "items": [
+      "/methods/method-001-fusion-atmospheric-correction/index.html"
+    ]
+  },
+  {
+    "listing": "/knowledge/methods.html",
     "items": []
   },
   {
@@ -26,27 +44,27 @@
     ]
   },
   {
-    "listing": "/knowledge/literature.html",
+    "listing": "/papers/index.html",
     "items": [
-      "/knowledge/vault/02 Literature/Papers/Test Paper.html"
+      "/papers/paper-001-atmospheric-correction/index.html"
     ]
   },
   {
-    "listing": "/knowledge/methods.html",
-    "items": []
-  },
-  {
-    "listing": "/knowledge/experiments.html",
-    "items": []
-  },
-  {
-    "listing": "/knowledge/projects.html",
-    "items": []
-  },
-  {
-    "listing": "/methods/index.html",
+    "listing": "/datasets/index.html",
     "items": [
-      "/methods/method-001-fusion-atmospheric-correction/index.html"
+      "/datasets/dataset-001-sentinel1/index.html"
+    ]
+  },
+  {
+    "listing": "/experiments/index.html",
+    "items": [
+      "/experiments/exp-001-fusion-loocv/index.html"
+    ]
+  },
+  {
+    "listing": "/projects/index.html",
+    "items": [
+      "/projects/project-001-phd-nrw-insar/index.html"
     ]
   },
   {
@@ -54,24 +72,6 @@
     "items": [
       "/literature/lit-002-mitigation-tropospheric-turbulent-delays/index.html",
       "/literature/lit-001-murray-2019/index.html"
-    ]
-  },
-  {
-    "listing": "/papers/index.html",
-    "items": [
-      "/papers/paper-001-atmospheric-correction/index.html"
-    ]
-  },
-  {
-    "listing": "/ideas/index.html",
-    "items": [
-      "/ideas/idea-001-atmospheric-residual-diagnostics/index.html"
-    ]
-  },
-  {
-    "listing": "/datasets/index.html",
-    "items": [
-      "/datasets/dataset-001-sentinel1/index.html"
     ]
   }
 ]
