@@ -1,14 +1,20 @@
 [
   {
-    "listing": "/ideas/index.html",
+    "listing": "/experiments/index.html",
     "items": [
-      "/ideas/idea-001-atmospheric-residual-diagnostics/index.html"
+      "/experiments/exp-001-fusion-loocv/index.html"
     ]
   },
   {
-    "listing": "/knowledge/literature.html",
+    "listing": "/methods/index.html",
     "items": [
-      "/knowledge/vault/02 Literature/Papers/Test Paper.html"
+      "/methods/method-001-fusion-atmospheric-correction/index.html"
+    ]
+  },
+  {
+    "listing": "/ideas/index.html",
+    "items": [
+      "/ideas/idea-001-atmospheric-residual-diagnostics/index.html"
     ]
   },
   {
@@ -24,18 +30,24 @@
     "items": []
   },
   {
-    "listing": "/methods/index.html",
+    "listing": "/papers/index.html",
     "items": [
-      "/methods/method-001-fusion-atmospheric-correction/index.html"
+      "/papers/paper-001-atmospheric-correction/index.html"
     ]
+  },
+  {
+    "listing": "/knowledge/ideas.html",
+    "items": []
   },
   {
     "listing": "/knowledge/methods.html",
     "items": []
   },
   {
-    "listing": "/knowledge/ideas.html",
-    "items": []
+    "listing": "/knowledge/literature.html",
+    "items": [
+      "/knowledge/vault/02 Literature/Papers/Test Paper.html"
+    ]
   },
   {
     "listing": "/logs/index.html",
@@ -44,21 +56,10 @@
     ]
   },
   {
-    "listing": "/papers/index.html",
+    "listing": "/literature/index.html",
     "items": [
-      "/papers/paper-001-atmospheric-correction/index.html"
-    ]
-  },
-  {
-    "listing": "/datasets/index.html",
-    "items": [
-      "/datasets/dataset-001-sentinel1/index.html"
-    ]
-  },
-  {
-    "listing": "/experiments/index.html",
-    "items": [
-      "/experiments/exp-001-fusion-loocv/index.html"
+      "/literature/lit-002-mitigation-tropospheric-turbulent-delays/index.html",
+      "/literature/lit-001-murray-2019/index.html"
     ]
   },
   {
@@ -68,10 +69,9 @@
     ]
   },
   {
-    "listing": "/literature/index.html",
+    "listing": "/datasets/index.html",
     "items": [
-      "/literature/lit-002-mitigation-tropospheric-turbulent-delays/index.html",
-      "/literature/lit-001-murray-2019/index.html"
+      "/datasets/dataset-001-sentinel1/index.html"
     ]
   }
 ]
